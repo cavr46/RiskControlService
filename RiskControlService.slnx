@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/docker/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Folder Name="/Elementos de la solución/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="RiskControlService.Api/RiskControlService.Api.csproj" />
+    <Project Path="RiskControlService.Application/RiskControlService.Application.csproj" />
+    <Project Path="RiskControlService.Domain/RiskControlService.Domain.csproj" />
+    <Project Path="RiskControlService.Infrastructure/RiskControlService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <File Path="../../auth.png" />
+    <File Path="../../pay1.png" />
+    <File Path="../../pay2.png" />
+    <File Path="../../worker.png" />
+  </Folder>
+  <Folder Name="/workers/">
+    <Project Path="RiskControlService.Worker/RiskControlService.Worker.csproj" Id="920bb27f-cb2b-47fa-88c3-5ad46d714bfc" />
+  </Folder>
+</Solution>
