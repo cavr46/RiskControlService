@@ -253,3 +253,12 @@ Logging is configured per project in appsettings.json. The Worker Service and AP
 - All database operations use Entity Framework Core with async/await patterns
 - Consumer groups in Kafka are separated to avoid conflicts
 - Payment status updates use EF Core change tracking for reliability
+
+## Postman Testing
+
+<img width="1379" height="967" alt="image" src="https://github.com/user-attachments/assets/e8e02be7-11e4-4274-b5e9-fd2d06a7ad5d" />
+
+<img width="1379" height="969" alt="image" src="https://github.com/user-attachments/assets/7ec49633-2a6c-45e3-b98e-290e76bdec0a" />
+
+<img width="1383" height="967" alt="image" src="https://github.com/user-attachments/assets/b9408de4-d0b9-4708-81f5-44e4d1eded7b" />
+
